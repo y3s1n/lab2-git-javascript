@@ -18,3 +18,9 @@ function divide(a, b) {
     }
     return a / b;
 }
+
+console.log('Testing Math Functions');
+console.log('add(5, 3) =', add(5, 3));
+console.log('subtract(10, 4)=', subtract(10, 4));
+console.log('multiply(3, 7) =', multiply(3,7));
+console.log('divide(20, 4) =', divide(20, 4));
