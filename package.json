@@ -1,12 +1,13 @@
 {
   "name": "lab2-git-javascript",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.1.0",
+  "description": "Basic Javascript utilities with Git",
+    "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start":"node index.js",
+    "test": "node test.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "author": "Yesin Qasem",
+  "license": "MIT"
 }
