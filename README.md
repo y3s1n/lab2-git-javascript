@@ -12,9 +12,16 @@ node index.js
 ```bash
 node index
 ```
+## Features
+- **Math utilities**: Basic arithmetic, factorial, power operations
+- **String utilities**: Reverse, captialize, palindrome checking
+- **Array utilities**: Sum, average, filtering, duplicate removal
+
+
 ## Author
 Yesin Qasem
 [yesinq88@gmail.com](mailto:yesinq88@gmail.com)
 
 ## License
 MIT
+
