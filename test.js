@@ -19,6 +19,10 @@ describe('Math Module', () => {
         it('should throw error when dividing by zero', () => {
             assert.throws(() => math.divide(10,0), /Cannot divide by zero/);
         });
+
+        it('should throw new error when adding strings', () => {
+            assert.throws(() => math.add("two", "five"), /Cannot add strings!/);
+        });
     });
 });
 

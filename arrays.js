@@ -22,8 +22,8 @@ export function sum(arr) {
  * @returns {number} Average value
  */
 export function average(arr) {
-    if (!Array.isArray(arr)) {
-        throw new Error('Input must be an array');
+    if (!Array.isArray(arr)|| arr.length === 0){
+        throw new Error('Input must be a non-empty array');
     }
     return sum(arr) / arr.length;
 }
