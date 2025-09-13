@@ -10,7 +10,10 @@
  * @returns {number} Sum of all elements
  */
 export function sum(arr) {
-    return 'Stubbed';
+    if (!Array.isArray(arr)) {
+        throw new Error('Input must be an array');
+    }
+    return arr.reduce((acc, num) => acc + num, 0);
 }
 
 /**
@@ -19,7 +22,10 @@ export function sum(arr) {
  * @returns {number} Average value
  */
 export function average(arr) {
-    return 'stubbed';
+    if (!Array.isArray(arr)) {
+        throw new Error('Input must be an array');
+    }
+    return sum(arr) / arr.length;
 }
 
 /**
@@ -28,7 +34,10 @@ export function average(arr) {
  * @returns {number[]} Array of even numbers
  */
 export function filterEven(arr) {
-    return 'Stubbed';
+    if (!Array.isArray(arr)) {
+        throw new Error('Input must be an Array');
+    }
+    return arr.filter(num => num % 2 === 0);
 }
 
 /**
